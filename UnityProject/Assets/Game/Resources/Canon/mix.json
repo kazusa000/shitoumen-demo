@@ -1,0 +1,354 @@
+{
+  "tracks": [
+    {
+      "id": "title",
+      "path": "bgm/bgm01nl.wav",
+      "db": -9,
+      "loop": [],
+      "music": true
+    },
+    {
+      "id": "summer_afternoon",
+      "path": "bgm/bgm03.wav",
+      "db": -17.8,
+      "loop": [
+        238626,
+        5998765
+      ],
+      "music": true
+    },
+    {
+      "id": "dusk_gel_banana",
+      "path": "bgm/bgm05.wav",
+      "db": -18,
+      "loop": [
+        459337,
+        9675363
+      ],
+      "music": true
+    },
+    {
+      "id": "midnight_loto6",
+      "path": "bgm/bgm06.wav",
+      "db": -14.5,
+      "loop": [
+        937531,
+        6892785
+      ],
+      "music": true
+    },
+    {
+      "id": "worldline_0571015",
+      "path": "bgm/bgm08.wav",
+      "db": 3,
+      "loop": [
+        227792,
+        7198547
+      ],
+      "music": true
+    },
+    {
+      "id": "branch_b",
+      "path": "bgm/bgm11.wav",
+      "db": -9.5,
+      "loop": [
+        263011,
+        7431013
+      ],
+      "music": true
+    },
+    {
+      "id": "title_start",
+      "path": "sfx/gamestart.wav",
+      "db": -14,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "ui_cursor",
+      "path": "sfx/sysse_select.wav",
+      "db": -18,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "ui_confirm",
+      "path": "sfx/sysse_ok.wav",
+      "db": -15,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "ui_back",
+      "path": "sfx/sysse_cancel.wav",
+      "db": -15,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "ui_error",
+      "path": "sfx/error.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "ui_page",
+      "path": "sfx/page.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "street",
+      "path": "sfx/SGSE007L.wav",
+      "db": -21,
+      "loop": [
+        122277,
+        737930
+      ],
+      "music": false
+    },
+    {
+      "id": "cicadas",
+      "path": "sfx/SGSE004L.wav",
+      "db": -26.3,
+      "loop": [
+        18097,
+        966942
+      ],
+      "music": false
+    },
+    {
+      "id": "fan_day",
+      "path": "sfx/derived_fan_day.wav",
+      "db": -16,
+      "loop": [
+        0,
+        396900
+      ],
+      "music": false
+    },
+    {
+      "id": "fan_night",
+      "path": "sfx/derived_fan_night.wav",
+      "db": -15,
+      "loop": [
+        0,
+        396900
+      ],
+      "music": false
+    },
+    {
+      "id": "lab_door",
+      "path": "sfx/SE00_00.wav",
+      "db": -12,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "footsteps",
+      "path": "sfx/SE02_22.wav",
+      "db": -13,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "fridge",
+      "path": "sfx/SE00_22.wav",
+      "db": -13,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "timer_reverse",
+      "path": "sfx/SGSE032.wav",
+      "db": -13,
+      "loop": [
+        0,
+        177697
+      ],
+      "music": false
+    },
+    {
+      "id": "crt_static",
+      "path": "sfx/SGSE005L.wav",
+      "db": -26,
+      "loop": [
+        178,
+        119824
+      ],
+      "music": false
+    },
+    {
+      "id": "cloth",
+      "path": "sfx/SE04_13.wav",
+      "db": -18,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "banana_break",
+      "path": "sfx/SE04_17.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "microwave_door",
+      "path": "sfx/SE00_23.wav",
+      "db": -14,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "microwave_key",
+      "path": "sfx/SE06_10.wav",
+      "db": -18,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "microwave_hum",
+      "path": "sfx/SGSE145.wav",
+      "db": -21,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "microwave_arc",
+      "path": "sfx/SGSE035L.wav",
+      "db": -16,
+      "loop": [
+        55846,
+        479293
+      ],
+      "music": false
+    },
+    {
+      "id": "crt_discharge",
+      "path": "sfx/SGSE154.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "arc_surge",
+      "path": "sfx/sgse225.wav",
+      "db": -18,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "timer_done",
+      "path": "sfx/SGSE010.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "gel",
+      "path": "sfx/SGSE129.wav",
+      "db": -21,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_open",
+      "path": "sfx/SGSE339.wav",
+      "db": -11,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_close",
+      "path": "sfx/SGSE143.wav",
+      "db": -14,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_key",
+      "path": "sfx/SGSE158.wav",
+      "db": -25,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_type",
+      "path": "sfx/SGSE176.wav",
+      "db": -13,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_send",
+      "path": "sfx/SGSE164.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_vibrate",
+      "path": "sfx/SE10_12.wav",
+      "db": -15,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_ring",
+      "path": "sfx/SGSE168.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_sms",
+      "path": "sfx/SGSE165.wav",
+      "db": -17,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "phone_inbox",
+      "path": "sfx/SE10_14.wav",
+      "db": -20,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "nixie_roll",
+      "path": "sfx/SGSE330L.wav",
+      "db": -13,
+      "loop": [
+        0,
+        206728
+      ],
+      "music": false
+    },
+    {
+      "id": "nixie_lock",
+      "path": "sfx/SGSE112.wav",
+      "db": -14,
+      "loop": [],
+      "music": false
+    },
+    {
+      "id": "heartbeat",
+      "path": "sfx/SE08_01L.wav",
+      "db": -17,
+      "loop": [
+        0,
+        196439
+      ],
+      "music": false
+    },
+    {
+      "id": "reading_steiner",
+      "path": "sfx/sgreboot_worldlinechange_short.wav",
+      "db": -19,
+      "loop": [],
+      "music": false
+    }
+  ]
+}

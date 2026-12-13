@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: ae48a0725d1ebb748a1f131deb329eb4
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 0
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: happy_cheer
+      takeName: cheer.001
+      internalID: 2803362812073502254
+      firstFrame: 0
+      lastFrame: 290
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 0
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 1
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_UpperLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_UpperLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_LowerLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_LowerLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_Foot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_Foot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_Shoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_Shoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_UpperArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_UpperArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_LowerArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_LowerArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_Hand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_Hand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_Toes
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_Toes
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_ThumbProximal
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_ThumbIntermediate
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_ThumbDistal
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_IndexProximal
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_IndexIntermediate
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_IndexDistal
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_MiddleProximal
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_MiddleIntermediate
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_MiddleDistal
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_RingProximal
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_RingIntermediate
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_RingDistal
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_PinkyProximal
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_PinkyIntermediate
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Left_PinkyDistal
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_ThumbProximal
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_ThumbIntermediate
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_ThumbDistal
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_IndexProximal
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_IndexIntermediate
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_IndexDistal
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_MiddleProximal
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_MiddleIntermediate
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_MiddleDistal
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_RingProximal
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_RingIntermediate
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_RingDistal
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_PinkyProximal
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_PinkyIntermediate
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Right_PinkyDistal
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: UpperChest
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: happy_cheer(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature
+      parentName: happy_cheer(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hips
+      parentName: Armature
+      position: {x: -0.000000009313226, y: 0.002516508, z: 0.54710674}
+      rotation: {x: 0.49999988, y: 0.5, z: 0.5000001, w: 0.5}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999999}
+    - name: Spine
+      parentName: Hips
+      position: {x: 0.0000000054700706, y: 0.06246947, z: 2.6193447e-10}
+      rotation: {x: -0.0007698534, y: -0.027734997, z: -0.027734997, w: 0.99923015}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: Chest
+      parentName: Spine
+      position: {x: -0.000000010302756, y: 0.0703864, z: 0.000000006897608}
+      rotation: {x: -0.006033241, y: -0.054715335, z: -0.05446453, w: 0.99699724}
+      scale: {x: 1, y: 0.99999976, z: 0.9999999}
+    - name: UpperChest
+      parentName: Chest
+      position: {x: -0.00000003306195, y: 0.07124765, z: -0.000000008381903}
+      rotation: {x: -0.0017997597, y: -0.010309744, z: -0.01015196, w: 0.9998938}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1.0000001}
+    - name: Neck
+      parentName: UpperChest
+      position: {x: -0.0035700342, y: 0.08274398, z: 0.0006709285}
+      rotation: {x: 0.003577609, y: 0.16091746, z: 0.1630621, w: 0.9733979}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Neck_Twist_A
+      parentName: Neck
+      position: {x: 0.00000002142042, y: 0.027607791, z: 0.000000028871}
+      rotation: {x: 0.0000000013969835, y: 0.00000005960463, z: 0.000000021129376, w: 1}
+      scale: {x: 1, y: 0.9999995, z: 0.99999976}
+    - name: Head
+      parentName: Neck
+      position: {x: 0.000000039115548, y: 0.05521564, z: -0.000000025844201}
+      rotation: {x: -0.1414214, y: 0.3000002, z: 0.28284246, w: 0.90000004}
+      scale: {x: 1, y: 0.9999999, z: 1.0000001}
+    - name: Left_Eye
+      parentName: Head
+      position: {x: 0.01380397, y: 0.049694106, z: -0.013803901}
+      rotation: {x: -0.13156945, y: -0.000000029802319, z: -0.13156942, w: 0.98253703}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: Right_Eye
+      parentName: Head
+      position: {x: -0.013803873, y: 0.04969412, z: 0.013803943}
+      rotation: {x: 0.13156942, y: -0.00000017881389, z: 0.13156956, w: 0.98253703}
+      scale: {x: 1.0000001, y: 0.9999999, z: 0.9999999}
+    - name: Left_Shoulder
+      parentName: UpperChest
+      position: {x: 0.005327722, y: 0.05732614, z: -0.02086473}
+      rotation: {x: -0.6938772, y: -0.038430482, z: 0.0913016, w: 0.71324724}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999999}
+    - name: Left_UpperArm
+      parentName: Left_Shoulder
+      position: {x: -0.0000000037252903, y: 0.07071064, z: 0.00000016076956}
+      rotation: {x: -0.023732716, y: -0.0013144739, z: 0.031536393, w: 0.99922}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000002}
+    - name: Left_LowerArm
+      parentName: Left_UpperArm
+      position: {x: 0.0000000055879354, y: 0.16435389, z: -0.00000010244548}
+      rotation: {x: 0.011654547, y: -0.0012151294, z: 0.06274817, w: 0.99796057}
+      scale: {x: 1.0000014, y: 1.0000002, z: 1.0000006}
+    - name: Left_Hand
+      parentName: Left_LowerArm
+      position: {x: -0.000000034400728, y: 0.12505417, z: -0.00000008754432}
+      rotation: {x: -0.009006351, y: 0.0009682782, z: -0.05090575, w: 0.99866235}
+      scale: {x: 0.99999994, y: 1.0000005, z: 1.0000008}
+    - name: Left_ThumbProximal
+      parentName: Left_Hand
+      position: {x: -0.008851102, y: 0.022758633, z: 0.011718245}
+      rotation: {x: 0.095150776, y: -0.057849623, z: 0.31855428, w: 0.94134104}
+      scale: {x: 1, y: 0.9999998, z: 1.0000001}
+    - name: Left_ThumbIntermediate
+      parentName: Left_ThumbProximal
+      position: {x: 0.000000024214387, y: 0.020402923, z: 0.000000045634806}
+      rotation: {x: -0.016013553, y: 0.018908095, z: 0.036347695, w: 0.999032}
+      scale: {x: 1.0000008, y: 1.0000011, z: 1.0000002}
+    - name: Left_ThumbDistal
+      parentName: Left_ThumbIntermediate
+      position: {x: -0.000000048428774, y: 0.017033884, z: -0.00000012572855}
+      rotation: {x: -0.0000022798772, y: 0.000000024214382, z: -0.00000020884903, w: 1}
+      scale: {x: 1.0000004, y: 1.0000001, z: 1.0000006}
+    - name: Left_ThumbDistalEnd
+      parentName: Left_ThumbDistal
+      position: {x: 0.000000011175871, y: 0.009772343, z: -0.000000028405339}
+      rotation: {x: 0.0000066868943, y: -0.00000012852124, z: 0.00000007060576, w: 1}
+      scale: {x: 0.99999994, y: 1.0000004, z: 1}
+    - name: Left_IndexProximal
+      parentName: Left_Hand
+      position: {x: 0.0019924492, y: 0.059636325, z: 0.012782881}
+      rotation: {x: 0.006422911, y: -0.00017502402, z: 0.011904942, w: 0.9999085}
+      scale: {x: 1.0000005, y: 1.0000001, z: 1.0000006}
+    - name: Left_IndexIntermediate
+      parentName: Left_IndexProximal
+      position: {x: -0.0000000037252903, y: 0.016608683, z: -0.00000010803342}
+      rotation: {x: -0.000377829, y: -0.0006661202, z: 0.041353356, w: 0.9991444}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: Left_IndexDistal
+      parentName: Left_IndexIntermediate
+      position: {x: -0.000000007450581, y: 0.016187102, z: -0.000000033527613}
+      rotation: {x: 0.0000006558255, y: 0.0000000011641528, z: -0.00000015251146, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 0.9999997}
+    - name: Left_IndexDistalEnd
+      parentName: Left_IndexDistal
+      position: {x: 0.000000029802322, y: 0.01562664, z: -0.0000000721775}
+      rotation: {x: -0.000003802967, y: 0.000000027182365, z: -0.00000003731296, w: 1}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1}
+    - name: Left_MiddleProximal
+      parentName: Left_Hand
+      position: {x: 0.0010114852, y: 0.060004823, z: 0.0035133231}
+      rotation: {x: 0.021087732, y: -0.0012010162, z: 0.06873554, w: 0.9974114}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Left_MiddleIntermediate
+      parentName: Left_MiddleProximal
+      position: {x: 0.000000007450581, y: 0.017201085, z: 0.000000044703484}
+      rotation: {x: 0.00000005774197, y: -0.000000022468146, z: -0.012892075, w: 0.9999169}
+      scale: {x: 1.0000006, y: 1.0000008, z: 1.0000006}
+    - name: Left_MiddleDistal
+      parentName: Left_MiddleIntermediate
+      position: {x: -0.000000040978193, y: 0.01666614, z: -0.00000018440187}
+      rotation: {x: 0.000000001841477, y: 0.0000000016537002, z: 0.00000011548393, w: 1}
+      scale: {x: 1.0000006, y: 1.0000002, z: 1.0000002}
+    - name: Left_MiddleDistalEnd
+      parentName: Left_MiddleDistal
+      position: {x: 0.000000014901161, y: 0.013725493, z: 0.000000033993274}
+      rotation: {x: 0.0000000017394269, y: 0.000000009569266, z: -0.000000056810634, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Left_RingProximal
+      parentName: Left_Hand
+      position: {x: 0.000042388216, y: 0.059865054, z: -0.0052889735}
+      rotation: {x: 0.02111174, y: -0.0006590509, z: 0.043095607, w: 0.9988477}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000002}
+    - name: Left_RingIntermediate
+      parentName: Left_RingProximal
+      position: {x: -0.000000033527613, y: 0.015655465, z: -0.000000007450581}
+      rotation: {x: -0.000000059604616, y: 0.000000010651997, z: 0.0010039019, w: 0.9999995}
+      scale: {x: 1.0000002, y: 1.0000007, z: 1}
+    - name: Left_RingDistal
+      parentName: Left_RingIntermediate
+      position: {x: 0.000000016763806, y: 0.015168276, z: 0}
+      rotation: {x: 0.000000059608965, y: 0.0000000043057278, z: 0.00000012677624, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
+    - name: Left_RingDistalEnd
+      parentName: Left_RingDistal
+      position: {x: 0.000000039115548, y: 0.011531686, z: -0.000000006519258}
+      rotation: {x: -1.10453825e-11, y: -0.000000011001238, z: 0.000000022584564, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: Left_PinkyProximal
+      parentName: Left_Hand
+      position: {x: -0.002367815, y: 0.05871502, z: -0.014133282}
+      rotation: {x: 0.04109993, y: 0.00023799296, z: 0.011903866, w: 0.9990842}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+    - name: Left_PinkyIntermediate
+      parentName: Left_PinkyProximal
+      position: {x: 0.000000017229468, y: 0.012216786, z: -0.00000008195639}
+      rotation: {x: 0.00172577, y: 0.0004339017, z: 0.02170412, w: 0.9997629}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: Left_PinkyDistal
+      parentName: Left_PinkyIntermediate
+      position: {x: -0.00000003282912, y: 0.011251494, z: 0.000000067055225}
+      rotation: {x: -0.0000024256283, y: 0.000000008905767, z: -0.0000000092692805, w: 1}
+      scale: {x: 1, y: 1, z: 0.9999997}
+    - name: Left_PinkyDistalEnd
+      parentName: Left_PinkyDistal
+      position: {x: -0.000000012340024, y: 0.009885248, z: -0.00000010617077}
+      rotation: {x: 0.0000060180873, y: -0.0000000045107806, z: -0.00000010452581, w: 1}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000001}
+    - name: Right_Shoulder
+      parentName: UpperChest
+      position: {x: 0.0125391595, y: 0.057326037, z: 0.017506883}
+      rotation: {x: 0.038426585, y: 0.6938763, z: 0.6988025, w: -0.16951202}
+      scale: {x: 0.99999964, y: 0.99999964, z: 0.9999998}
+    - name: Right_UpperArm
+      parentName: Right_Shoulder
+      position: {x: 0.000000021129381, y: 0.070710614, z: -0.000000017462298}
+      rotation: {x: -0.039081257, y: -0.7056259, z: -0.005518211, w: 0.70748454}
+      scale: {x: 1.0000002, y: 0.9999999, z: 1}
+    - name: Right_LowerArm
+      parentName: Right_UpperArm
+      position: {x: -0.0000001002918, y: 0.16435397, z: -0.0000000069267116}
+      rotation: {x: -0.011955054, y: 0.92134976, z: -0.055780306, w: 0.38452616}
+      scale: {x: 0.9999999, y: 1.0000005, z: 0.9999997}
+    - name: Right_Hand
+      parentName: Right_LowerArm
+      position: {x: -0.00000001990702, y: 0.13761744, z: 0.000000024214387}
+      rotation: {x: 0.0077875596, y: -0.87683034, z: 0.06184419, w: 0.4767423}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: Right_ThumbProximal
+      parentName: Right_Hand
+      position: {x: 0.016625527, y: 0.012975735, z: -0.006852864}
+      rotation: {x: -0.3328709, y: -0.16243646, z: -0.11281116, w: 0.92200065}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: Right_ThumbIntermediate
+      parentName: Right_ThumbProximal
+      position: {x: -0.000000028871, y: 0.017956233, z: -0.000000109896064}
+      rotation: {x: 0.007950895, y: 0.31377816, z: 0.034437213, w: 0.9488383}
+      scale: {x: 1.0000002, y: 0.9999997, z: 1.0000002}
+    - name: Right_ThumbDistal
+      parentName: Right_ThumbIntermediate
+      position: {x: 0.000000009313226, y: 0.01643141, z: -0.00000008568168}
+      rotation: {x: -0.0000021271392, y: 0.000009477132, z: 0.0000034365778, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Right_ThumbDistalEnd
+      parentName: Right_ThumbDistal
+      position: {x: 0.00000011920929, y: 0.009426667, z: 0.000000031664968}
+      rotation: {x: -0.0000000037257424, y: -0, z: 0.000000044703373, w: 1}
+      scale: {x: 0.9999997, y: 0.9999999, z: 0.9999998}
+    - name: Right_IndexProximal
+      parentName: Right_Hand
+      position: {x: 0.012720009, y: 0.0494098, z: 0.004166213}
+      rotation: {x: -0.0012504817, y: 0.91025555, z: -0.05579749, w: 0.41026828}
+      scale: {x: 1.0000002, y: 0.9999998, z: 1.0000006}
+    - name: Right_IndexIntermediate
+      parentName: Right_IndexProximal
+      position: {x: 0.000000018626451, y: 0.021384075, z: -0.000000048428774}
+      rotation: {x: 0.007140092, y: -0.000026702868, z: -0.014280043, w: 0.99987257}
+      scale: {x: 1.0000006, y: 1, z: 1}
+    - name: Right_IndexDistal
+      parentName: Right_IndexIntermediate
+      position: {x: -0.000000011175871, y: 0.013739818, z: 0.00000012107193}
+      rotation: {x: 0.00000024680037, y: -0.0000004417541, z: 0.00000025438874, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 1.0000005}
+    - name: Right_IndexDistalEnd
+      parentName: Right_IndexDistal
+      position: {x: 0.00000016205013, y: 0.013264379, z: -0.00000007636845}
+      rotation: {x: 0.0000013881368, y: 0.0000006868811, z: 0.0000015869475, w: 1}
+      scale: {x: 1, y: 1.0000004, z: 0.99999994}
+    - name: Right_MiddleProximal
+      parentName: Right_Hand
+      position: {x: 0.003622446, y: 0.049850952, z: 0.002257665}
+      rotation: {x: -0.018895661, y: 0.6294788, z: -0.06941098, w: 0.77368057}
+      scale: {x: 1.000001, y: 1.0000002, z: 1.0000012}
+    - name: Right_MiddleIntermediate
+      parentName: Right_MiddleProximal
+      position: {x: 0.000000003958121, y: 0.021600198, z: 0.00000007923518}
+      rotation: {x: -0.00000021606674, y: 0.00000044703464, z: 0.005376254, w: 0.9999856}
+      scale: {x: 1.0000002, y: 0.99999994, z: 0.99999994}
+    - name: Right_MiddleDistal
+      parentName: Right_MiddleIntermediate
+      position: {x: -0.000000020721927, y: 0.015483184, z: -0.000000015716068}
+      rotation: {x: 0.00000011516175, y: -0.00000006022464, z: 0.00000015133995, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Right_MiddleDistalEnd
+      parentName: Right_MiddleDistal
+      position: {x: 0.000000013853423, y: 0.01275119, z: 0.000000011641532}
+      rotation: {x: -0.000000048107367, y: 0.00000005986416, z: -0.00000060349674, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000004}
+    - name: Right_RingProximal
+      parentName: Right_Hand
+      position: {x: -0.0053171916, y: 0.049136233, z: -0.0006692301}
+      rotation: {x: -0.023109088, y: 0.62993795, z: -0.06718389, w: 0.7733889}
+      scale: {x: 1.0000002, y: 0.9999998, z: 1.0000005}
+    - name: Right_RingIntermediate
+      parentName: Right_RingProximal
+      position: {x: 0.000000011175871, y: 0.019775061, z: -0.000000051863026}
+      rotation: {x: -0.000000080093706, y: 0.0000044405438, z: -0.0017986085, w: 0.99999845}
+      scale: {x: 1.0000005, y: 1.0000001, z: 1.0000004}
+    - name: Right_RingDistal
+      parentName: Right_RingIntermediate
+      position: {x: -0.0000000057043508, y: 0.0126380455, z: 0.00000006402843}
+      rotation: {x: -0.00000000393855, y: 0.00000011920193, z: -0.00000025506543, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000002}
+    - name: Right_RingDistalEnd
+      parentName: Right_RingDistal
+      position: {x: -0.000000031664968, y: 0.009607909, z: 0.000000024097972}
+      rotation: {x: 0.0000000058014638, y: -0.000000119198745, z: 0.00000019546117, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000004}
+    - name: Right_PinkyProximal
+      parentName: Right_Hand
+      position: {x: -0.013247299, y: 0.04881404, z: -0.005650539}
+      rotation: {x: -0.013125346, y: 0.6303047, z: -0.05371317, w: 0.77437633}
+      scale: {x: 1.0000004, y: 1.0000001, z: 1.0000005}
+    - name: Right_PinkyIntermediate
+      parentName: Right_PinkyProximal
+      position: {x: 0.000000020067091, y: 0.013149145, z: 0.00000009505311}
+      rotation: {x: 0.009300653, y: -0.44644526, z: -0.03703983, w: 0.8939957}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Right_PinkyDistal
+      parentName: Right_PinkyIntermediate
+      position: {x: 0.000000023515895, y: 0.0110164685, z: -0.0000000037252903}
+      rotation: {x: -0.0000027194603, y: 0.000022262322, z: 0.000003703402, w: 1}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1}
+    - name: Right_PinkyDistalEnd
+      parentName: Right_PinkyDistal
+      position: {x: -0.00000008754432, y: 0.009678221, z: -0.00000014761463}
+      rotation: {x: 0.0000015264444, y: -0.000012695783, z: -0.000002441927, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000002}
+    - name: Left_UpperLeg
+      parentName: Hips
+      position: {x: 0.0078086904, y: -0.027330453, z: -0.05075645}
+      rotation: {x: 0.99750566, y: 0.049339116, z: 0.049321495, w: -0.010751127}
+      scale: {x: 1.000025, y: 1.0000007, z: 1.0000002}
+    - name: Left_LowerLeg
+      parentName: Left_UpperLeg
+      position: {x: 9.313226e-10, y: 0.23546119, z: 0}
+      rotation: {x: -0.0064722123, y: 0.01523657, z: -0.016215103, w: 0.99973154}
+      scale: {x: 0.9999972, y: 1.0000033, z: 1.0000002}
+    - name: Left_Foot
+      parentName: Left_LowerLeg
+      position: {x: 0.000000016763806, y: 0.2402046, z: 0.000000028405339}
+      rotation: {x: 0.2964352, y: -0.44669923, z: 0.4894, w: 0.6878034}
+      scale: {x: 1.0000008, y: 1.0000021, z: 0.99999815}
+    - name: Left_Toes
+      parentName: Left_Foot
+      position: {x: -0.00000004284084, y: 0.08419082, z: 0.00000006798655}
+      rotation: {x: -0.23314187, y: 0.20988142, z: -0.051609732, w: -0.9481198}
+      scale: {x: 1.0000017, y: 0.99999434, z: 1.0000032}
+    - name: Left_ToesEnd
+      parentName: Left_Toes
+      position: {x: 0.000000012067176, y: 0.04057945, z: -0.000000050204108}
+      rotation: {x: -0.00000016391272, y: 0.00000058114506, z: -0.00000010803338, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000006}
+    - name: Right_UpperLeg
+      parentName: Hips
+      position: {x: 0.007808687, y: -0.027330428, z: 0.05075646}
+      rotation: {x: 0.99746346, y: 0.050163966, z: 0.05016684, w: 0.0057889516}
+      scale: {x: 1.0000253, y: 1.0000006, z: 1.0000012}
+    - name: Right_LowerLeg
+      parentName: Right_UpperLeg
+      position: {x: -0.0000000013969839, y: 0.23546132, z: -0.000000009516953}
+      rotation: {x: 0.018070288, y: 0.015364819, z: -0.013380033, w: 0.9996292}
+      scale: {x: 0.99999803, y: 1.0000029, z: 1.0000008}
+    - name: Right_Foot
+      parentName: Right_LowerLeg
+      position: {x: 6.9849193e-10, y: 0.2402362, z: -0.0000000018626451}
+      rotation: {x: 0.20594068, y: -0.49629998, z: 0.53575873, w: 0.65133506}
+      scale: {x: 1.0000058, y: 0.9999953, z: 0.9999986}
+    - name: Right_Toes
+      parentName: Right_Foot
+      position: {x: 0.0000000121071935, y: 0.08464217, z: -0.000000027008355}
+      rotation: {x: -0.22827302, y: 0.267138, z: -0.06529682, w: -0.9339514}
+      scale: {x: 1.000001, y: 0.9999955, z: 1.0000046}
+    - name: Right_ToesEnd
+      parentName: Right_Toes
+      position: {x: 0.0000000117579475, y: 0.040856488, z: 0.000000022118911}
+      rotation: {x: -0.000000029802312, y: 0.000000014901156, z: -0.000000011175867, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: tripo_node_01a2686e
+      parentName: happy_cheer(Clone)
+      position: {x: -0.000000018626451, y: 0.000000028240308, z: 0.000000044703484}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21018, guid: 0000000000000000e000000000000000, type: 0}

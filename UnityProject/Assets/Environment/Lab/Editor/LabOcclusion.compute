@@ -1,0 +1,52 @@
+﻿// Editor-only cosine weighted short-range occlusion. No runtime shader changes.
+#pragma kernel Trace
+struct Bvh { float3 lo; int end; float3 hi; int first; int count; };
+struct Face { float3 a,b,c; };
+struct PointData { float3 p,n; int pixel; };
+StructuredBuffer<Bvh> tree;
+StructuredBuffer<Face> faces;
+StructuredBuffer<PointData> samples;
+RWStructuredBuffer<float> visibility;
+int count, nodes;
+float radiance(float3 org,float3 dir)
+{
+    float3 inv=rcp(dir+1.e-9);
+    float t=.92;
+    int i=0;
+    [loop] while(i<nodes)
+    {
+        Bvh a=tree[i];
+        float3 entry=(a.lo-org)*inv, leave=(a.hi-org)*inv;
+        float3 m=min(entry,leave), M=max(entry,leave);
+        if(max(max(m.x,m.y),max(m.z,0.0))>min(min(M.x,M.y),min(M.z,t))) { i=a.end; continue; }
+        [loop] for(int k=0;k<a.count;k++)
+        {
+            Face tri=faces[a.first+k];
+            float3 h=cross(dir,tri.c), s=org-tri.a, q=cross(s,tri.b);
+            float det=dot(tri.b,h);
+            if(abs(det)<1.e-10)continue;
+            float u=dot(s,h)/det, v=dot(dir,q)/det, f=dot(tri.c,q)/det;
+            if(u>=0 && v>=0 && u+v<=1 && f>.0008 && f<t)t=f;
+        }
+        i++;
+    }
+    return 1-pow(saturate(1-t/.92),1.7);
+}
+[numthreads(64,1,1)]
+void Trace(uint3 id:SV_DispatchThreadID)
+{
+    uint i=id.x;
+    if(i>=(uint)count)return;
+    PointData s=samples[i];
+    float3 n=normalize(s.n);
+    float3 x=normalize(cross(n,abs(n.z)<.88?float3(0,0,1):float3(0,1,0)));
+    float3 y=cross(n,x);
+    float light=0;
+    [loop] for(int j=0;j<80;j++)
+    {
+        float a=(j+.5)/80, phase=2.39996323*j;
+        float3 dir=sqrt(1-a)*n+sqrt(a)*(cos(phase)*x+sin(phase)*y);
+        light+=radiance(s.p+n*.003,dir);
+    }
+    visibility[i]=.11+.89*pow(saturate(light/80),2.35);
+}
