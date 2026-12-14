@@ -246,7 +246,9 @@ namespace M2
             }
             if(b.id=="42" && Progress<.205f){
                 var a=lab.actors[2];float u=Mathf.SmoothStep(0,1,Progress/.205f);
-                a.transform.position=V.Lerp(Anchor("Sofa").position+V.up*origin[2].y,origin[2],u)+V.forward*(.82f*Mathf.Sin(u*Mathf.PI));
+                var start=Anchor("Sofa").position+V.up*origin[2].y;
+                if(HandLens)start+=Anchor("Sofa").forward*.345f;
+                a.transform.position=V.Lerp(start,origin[2],u)+V.forward*(.82f*Mathf.Sin(u*Mathf.PI));
                 a.transform.rotation=Quaternion.Slerp(Anchor("Sofa").rotation,rotations[2],u);
             }
             if(!accented && Progress>.48f){

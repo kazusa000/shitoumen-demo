@@ -85,9 +85,11 @@ namespace M1
             // lid lead the smile and hold off reflex blinks during that beat.
             float wink=mood=="tutturu_cheer"?Mathf.SmoothStep(0,1,1-Mathf.Abs(since-.45f)/.25f):0;
             Blink*=1-wink;
+            bool keyed=hand?.Active==true;
+            if(keyed)Blink=hand.Lid;
             exp.SetWeight(ExpressionKey.Blink,Blink);
-            exp.SetWeight(ExpressionKey.BlinkLeft,winkRight?0:wink*(1-Blink));
-            exp.SetWeight(ExpressionKey.BlinkRight,winkRight?wink*(1-Blink):0);
+            exp.SetWeight(ExpressionKey.BlinkLeft,keyed?hand.Left:winkRight?0:wink*(1-Blink));
+            exp.SetWeight(ExpressionKey.BlinkRight,keyed?hand.Right:winkRight?wink*(1-Blink):0);
             float open=0;
             if(useVoice)lips.ApplyBlendShapes();
             for(int i=0;i<5;i++)
@@ -112,15 +114,16 @@ namespace M1
                     case 2:intensity*=lipsFree;break;
                     case 3:intensity*=1-channels[6]*.22f;break;
                 }
-                exp.SetWeight(c.key,intensity);
+                exp.SetWeight(c.key,keyed?0:intensity);
             }
+            if(keyed)hand.Expressions(lipsFree);
             if(name=="Mayuri"){
                 // A cut between marks is not a physical acceleration. Drop the
                 // skirt's previous velocity before solving the new seated pose.
-                if((transform.position-lastRoot).sqrMagnitude>.16f)
-                    model.Runtime.SpringBone.RestoreInitialTransform();
-                lastRoot=transform.position;
                 var hips=Bone(HumanBodyBones.Hips);
+                if((hips.position-lastRoot).sqrMagnitude>.16f)
+                    model.Runtime.SpringBone.RestoreInitialTransform();
+                lastRoot=hips.position;
                 float Flex(HumanBodyBones a,HumanBodyBones b){
                     Vector3 d=hips.InverseTransformDirection(Bone(b).position-Bone(a).position);
                     return Mathf.Atan2(d.z,-d.y)*Mathf.Rad2Deg;
@@ -130,7 +133,7 @@ namespace M1
                 exp.SetWeight(drape,Mathf.InverseLerp(55,88,bend));
             }
             if(name=="Okabe"){
-                float laugh=mood=="chuuni_manic"?Mathf.SmoothStep(1,0,(since-1.6f)/.8f):0;
+                float laugh=!keyed && mood=="chuuni_manic"?Mathf.SmoothStep(1,0,(since-1.6f)/.8f):0;
                 exp.SetWeight(jaw,laugh*(.37f+.16f*Mathf.Sin(since*16))*(1-.65f*mouth));
             }
         }

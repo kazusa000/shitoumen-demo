@@ -12,6 +12,7 @@ namespace M1
     [DefaultExecutionOrder(500)]
     public sealed partial class Performer : MonoBehaviour
     {
+        [System.NonSerialized] public HandTake hand;
         public Animator body;
         public RuntimeAnimatorController motion;
         public Vrm10Instance model;
@@ -216,7 +217,7 @@ namespace M1
             float t=Time.time+phase;
             var ray=lens.transform.position-head.position;
             if(!playingClip && !body.runtimeAnimatorController) Idle(t,ray);
-            DirectGaze(ray);
+            if(hand?.Active!=true)DirectGaze(ray);
             float angle=Vector3.Angle(ray,head.forward);
             bool show=angle<53;
             if(show!=split)
@@ -233,6 +234,7 @@ namespace M1
             }
             Act();
             model.Runtime.Process();
+            if(hand?.Active==true)hand.Eyes();
             optics.GetPropertyBlock(glints);
             glints.SetVector("_Travel",new Vector4(.006f*Mathf.Sin(2.4f*t),.004f*Mathf.Sin(2.1f*t),0,0));
             optics.SetPropertyBlock(glints);

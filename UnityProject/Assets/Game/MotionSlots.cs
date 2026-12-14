@@ -38,12 +38,14 @@ namespace M1
         public double TakeTime=>tracks[port].IsValid()?tracks[port].GetTime():0;
         public float Elapsed=>age;
         public float Blend=>layers.IsValid()?layers.GetInputWeight(1):0;
+        public void StartHand(string path,int index,float seconds)=>performer.hand.Start(path,index,seconds,pelvis);
         public void Bind(AnimationClip[] library)
         {
             bones=planted.Select(performer.Bone).ToArray();
             rest=bones.Select(b=>b?b.localRotation:Quaternion.identity).ToArray();
             pelvis=bones[0].localPosition;
             clips=library;
+            performer.hand=new HandTake(performer);
             for(int i=0;i<initial.Length;i++){
                 var t=performer.Bone((H)i);
                 initial[i]=t?t.localRotation:Quaternion.identity;
@@ -111,6 +113,7 @@ namespace M1
         void Update()
         {
             if(!graph.IsValid())return;
+            if(performer.hand.Active)return;
             age+=Time.deltaTime;
             if(span>0 && tracks[port].IsValid()){
                 bool paused=director && (director.history || director.Phone!=M2.Page.Closed);
@@ -157,6 +160,7 @@ namespace M1
                 fitted=true;
                 Debug.Log($"S2 planted {name} before={floor:F5} after={Sole():F5}");
             }
+            if(performer.hand.Active){performer.hand.Apply(director.TakeAge,pelvis);return;}
             if(seated)
             {
                 var axis=transform.right;
@@ -185,6 +189,7 @@ namespace M1
             Contacts();
             float t=Time.time+performer.phase;
             performer.Bone(H.Chest).localRotation*=Quaternion.Euler(.95f*Mathf.Sin(1.65f*t),1.2f*Mathf.Sin(t),.51f*Mathf.Cos(t));
+            performer.hand.Release();
         }
         // Correct a small source skeleton's reach against the actual costume.
         // Keep the sampled wrist rotation and elbow motion, constrain hand targets only.

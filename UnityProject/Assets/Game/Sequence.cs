@@ -105,6 +105,7 @@ namespace M2
             state.held=false;
             Speak(Line);
             Cast(Line);
+            HandCue(id);
             insert=false;
             if(Line!=null)
             {
@@ -113,6 +114,7 @@ namespace M2
                 if(!restore){state.log.Add(id);}
             }
             else lab.Select(0);
+            HandCamera();
             score.Cue(id);
             prop.Arrange();
             Refresh();
@@ -208,7 +210,14 @@ namespace M2
         void LateUpdate()
         {
             Pan();
-            FrameShot();
+            if(!HandLens)FrameShot();
+            else {
+                // A priority change can reach the brain a frame after Cast resets all portrait FOVs.
+                // Keep the rendered cut on the same frame as the subtitle and the actor clocks.
+                var cam=lab.shots[lab.Shot];
+                lab.lens.transform.SetPositionAndRotation(cam.transform.position,cam.transform.rotation);
+                lab.lens.fieldOfView=cam.Lens.FieldOfView;
+            }
         }
         public void Meter()
         {
@@ -288,6 +297,7 @@ namespace M2
             if(Line==null || Phone!=Page.Closed || history)return;
             age+=Time.deltaTime;
             Direct();
+            HandCamera();
             AdvancePlayback(Keyboard.current!=null && Keyboard.current.ctrlKey.isPressed);
         }
         public void AdvancePlayback(bool skip)

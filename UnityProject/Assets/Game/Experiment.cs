@@ -119,7 +119,24 @@ namespace M2
         {
             fan.localRotation=Quaternion.Euler(Time.time*234,0,0);
             var b=s.bodies[0];
-            bool calling=b.Current is "phone_call" or "okabe_read_message" && b.Blend>.04f && !s.DisplayPhone;
+            // FK playback freezes the legacy mixer. Use the authored grip frames instead.
+            float frame=1+s.TakeAge*30;
+            bool holding=b.performer.hand.Active ? s.Line?.id switch {
+                "19"=>frame>=26,
+                "28"=>frame>=174,
+                "29" or "43" or "58" or "64"=>true,
+                "55"=>frame<243,
+                "57"=>frame>=66,
+                "63"=>frame>=235,
+                "46"=>frame>=137,
+                "54"=>frame>=230,
+                "47"=>frame<127,
+                "47B"=>frame<84,
+                _=>false
+            } : (b.Current is "phone_call" or "okabe_read_message") && b.Blend>.04f;
+            // During a read-only close-up the hand is still visible beside the LCD.
+            bool calling=holding && s.Phone==Page.Closed &&
+                (!s.DisplayPhone || b.performer.hand.Active && s.Line?.id!="19");
             receiver.gameObject.SetActive(calling);
             if(calling){
                 var a=s.lab.actors[0];
@@ -149,11 +166,12 @@ namespace M2
                 var q=Quaternion.AngleAxis(Time.time*61,V.up);
                 tray.rotation=q*still;single.rotation=q;
             }
-            taste.gameObject.SetActive(id=="27" && u>.236f && u<.599f);
+            taste.gameObject.SetActive(id=="27" && u>.236f && u<.51f);
             if(taste.gameObject.activeSelf){
                 var finger=s.lab.actors[1].Bone(HumanBodyBones.RightIndexDistal);
                 taste.position=finger.position+(finger.position-finger.parent.position).normalized*.016f;
-                taste.position+=s.lab.actors[1].Bone(HumanBodyBones.Head).forward*(.009f*Ramp(.38f,.46f));
+                taste.position+=s.lab.actors[1].Bone(HumanBodyBones.Head).forward*(.004f*Ramp(.38f,.44f));
+                taste.localScale=new V(.015f,.013f,.017f)*(1-Ramp(.44f,.51f));
             }
             bool active=!s.shifting && (id=="20" || id=="21" && u<.37f || id=="48" || id is "19" or "47" && s.Progress>.72f);
             bool tv=s.lab.Shot==7 && id=="48";

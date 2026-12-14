@@ -12,9 +12,8 @@ namespace M3
     {
         public static void Build()
         {
-            const string version="0.5";
+            const string version="1.0";
             string root=Path.GetFullPath(Application.dataPath+"/../../Builds/SteinsGate3D_CanonDemo_v"+version);
-            M2.CanonImport.Sync();
             // The original M2 fixtures are editor-only after the new voice cast is installed.
             if(AssetDatabase.IsValidFolder("Assets/Game/Resources/M2/Voice")){
                 string issue=AssetDatabase.MoveAsset("Assets/Game/Resources/M2/Voice","Assets/Game/Editor/LegacyVoice");
@@ -30,9 +29,17 @@ namespace M3
             Debug.Log("M3 Font unique="+chars.Length+" missing="+missing.Length+" "+missing);
             if(missing.Length>0)throw new BuildFailedException("Incomplete font");
             foreach(var b in script.lines)
+            {
                 if(!Resources.Load<AudioClip>("Canon/Voice/"+b.id)) throw new BuildFailedException("Missing voice "+b.id);
+                var path=M2.Sequence.HandPath(b.id);
+                foreach(string file in new[]{"Okabe","Kurisu","Mayuri","camera"}){
+                    var asset=Resources.Load<TextAsset>(path+"/"+file);
+                    if(!asset)throw new BuildFailedException("Missing hand take "+path+"/"+file);
+                    Resources.UnloadAsset(asset);
+                }
+            }
             var sheet=JsonUtility.FromJson<M2.MixSheet>(Resources.Load<TextAsset>("Canon/mix").text);
-            if(sheet.tracks.Count(t=>t.music)!=6)throw new BuildFailedException("Expected six cues");
+            if(sheet.tracks.Length!=44 || sheet.tracks.Count(t=>t.music)!=6)throw new BuildFailedException("Expected 44 tracks including six cues");
             foreach(var t in sheet.tracks)
                 if(!File.Exists("../assets/audio/original_game/"+t.path))throw new BuildFailedException(t.path);
             var win=NamedBuildTarget.Standalone;

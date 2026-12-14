@@ -21,7 +21,7 @@ namespace M2
             target.Create();
             s.lab.lens.targetTexture=target;
             s.lab.lens.aspect=16f/9;
-            folder=Path.GetFullPath(Application.dataPath+"/../../../verification/canon_v05/player");
+            folder=Path.GetFullPath(Application.dataPath+"/../../../verification/v1_review/player");
             Directory.CreateDirectory(folder);
             Application.logMessageReceived+=Fail;
             StartCoroutine(Play());
@@ -114,6 +114,51 @@ namespace M2
             var greeting=clips.Single(c=>c.name=="04");
             Check(greeting.samples==238140 && greeting.channels==1,"04 original greeting PCM");
             Check(lines.All(b=>b.text.All(lab.hud.font.HasCharacter)),"dialogue glyph coverage");
+            if(Environment.GetCommandLineArgs().Contains("-hand-check")){
+                Check(Application.version=="1.0" && IntPtr.Size==8,"Windows x64 v1.0");
+                foreach(var beat in lines){
+                    foreach(var part in new[]{"Okabe","Kurisu","Mayuri","camera"}){
+                        var path=Sequence.HandPath(beat.id)+"/"+part;
+                        var track=Resources.Load<TextAsset>(path);
+                        if(!track)throw new InvalidOperationException(path);
+                        Resources.UnloadAsset(track);
+                    }
+                }
+                Check(lines.Count()==68,"204 actor tracks and 68 cameras");
+                s.Activate(0);
+                yield return Snap("Start",.83f);
+                Check(s.auto && s.Line?.id=="01" && s.voices[1].isPlaying && s.HandLens &&
+                    lab.actors.All(a=>a.hand.Active),"opening playback");
+                s.auto=false;
+                float t=s.TakeAge;
+                s.Backlog();yield return null;yield return null;
+                Check(s.TakeAge==t,"backlog freeze");s.Backlog();
+                s.Open(Page.Mail);yield return null;yield return null;
+                Check(s.TakeAge==t,"mail freeze");s.Open(Page.Closed);
+                s.Show(Menu.Pause);yield return null;yield return null;
+                Check(s.TakeAge==t,"pause freeze");s.Show(Menu.None);
+                yield return null;yield return null;
+                Check(s.TakeAge>t,"resume");
+                s.Next();Check(s.Line.id=="02" && s.HandLens,"early skip");
+                s.Begin("10");s.Next();Check(!s.Busy && lab.Shot==0,"investigation");
+                foreach(int i in new[]{0,2,1}){
+                    s.Guide();yield return new WaitForSecondsRealtime(.8f);
+                    Check(lab.Selected==i,"guide "+i);lab.Interact();
+                    s.Next();s.Next();
+                }
+                Check(s.Line?.id=="17" && s.Found==3,"all clues");
+                s.Begin("46");s.Next();yield return Snap("Choice",.75f);
+                s.Save();Check(s.Load() && s.Phone==Page.Draft && s.AtCall,"choice restore");
+                s.Choose(2);Check(s.Line.id=="47B" && s.HandLens,"hold branch");
+                s.Begin("50B");s.Next();s.Activate(0);s.Choose(1);
+                Check(s.Line.id=="47" && s.HandLens,"send branch");
+                s.Begin("49");yield return Snap("Shift",.85f);
+                Check(Mathf.Abs(s.Duration-5.91f)<.01f && lab.actors.All(a=>a.hand.Active),"retimed 49");
+                s.Begin("64");yield return Snap("Call",1.56f);
+                s.Next();Check(s.menu==Menu.Result,"result");
+                Debug.Log("HAND CHECK COMPLETE");
+                Application.Quit(0);yield break;
+            }
             var hud=lab.GetComponentsInChildren<Canvas>(true).Single(c=>c.renderMode==RenderMode.ScreenSpaceCamera);
             // Short standalone check for the v0.5 clothing revision. Stop before story traversal.
             if(Environment.GetCommandLineArgs().Contains("-kurisu-check"))

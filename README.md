@@ -13,7 +13,7 @@
 ## 主要特性
 
 - **电影化三渲二演出**：基于 Unity URP + `lilToon` 定制二次元光照与描边、Cinemachine 镜头切换、昼夜氛围光影（盛夏 / 黄昏 / 深夜 / 变动后）与原生 **4K 无边框全屏**渲染。
-- **3D 角色与全套表情/动捕**：包含冈部伦太郎、牧濑红莉栖、椎名真由理（及客串资产桥田至）VRM 1.0 模型，解耦面部表情与口型系统，并整合数十条真实视频转骨骼人体动捕动作。
+- **全剧 68 句纯手动 K 帧演出（`v1.0` 重制亮点）**：包含冈部伦太郎、牧濑红莉栖、椎名真由理（及客串资产桥田至）VRM 1.0 模型，全部 68 句共 **204 条三人同拍手 K 角色轨 + 68 条定制运镜轨**，经 VRM 绑定姿校准的 `FK01` 无损骨骼/眉眼/眼球格式导出进 Unity（抽测最大关节偏差 `< 0.03 mm`），叠加实时口型与发衣物理。
 - **可交互未来道具研究所**：支持第一人称自由漫游与重点调查（电话微波炉、凝胶香蕉特写、IBN/绿屏电脑）、3D 翻盖手机 `Phone Trigger` 抉择与双结局（发送 D-Mail 触发 Reading Steiner / 暂缓发送）。
 - **中文界面字幕 + 日语情感配音 + 自定义 BGM**：开箱即享完整中文界面/字幕与日语配音，并支持在运行目录 `CustomBGM/` 放入本地 WAV 实时热替换各幕背景音乐。
 
@@ -21,7 +21,7 @@
 
 ## 快速试玩（Windows 64 位）
 
-1. 从 [Releases](https://github.com/kazusa000/shitoumen-demo/releases) 下载 `SteinsGate3D_CanonDemo_v0.5_win64.zip` 并**完整解压**。
+1. 从 [Releases](https://github.com/kazusa000/shitoumen-demo/releases) 下载最新 `SteinsGate3D_CanonDemo_v1.0_win64.zip` 并**完整解压**。
 2. 保留整个文件夹结构，双击 `SteinsGate3D.exe` 启动（默认原生分辨率无边框全屏，按 `Alt + Enter` 可切换窗口/全屏）。
 
 ### 基础操作
@@ -75,6 +75,7 @@ shitoumen-demo/
 │   │   └── Settings/            # URP 渲染管线资产
 │   ├── Packages/                # Unity 包清单与 OpenUPM 配置
 │   └── ProjectSettings/         # Unity 项目设置
+├── performance/                 # v1.0 全剧 68 句 Blender 纯手 K 演出源码、规范与 FK01 导出工具
 ├── docs/                        # 电影化分镜剧本、管线文档与封面图
 └── OpenUnity.ps1                # Windows 快速启动脚本参考
 ```
@@ -84,10 +85,10 @@ shitoumen-demo/
 ## 致谢人员名单 / Credits
 
 - **总设计师**：Toumakazusa / Gemini 4 Neon
-- **总工程师**：GPT 6.3 Astra
+- **手 K 动画制作与总工程师**：GPT 6.3 Astra
 - **模型制作**：Tripo 智能网格 P2 / GPT 6.3 Astra
 - **配音**：GPT-SoVITS
-- **视频转骨骼动画**：FlowHMR
+- **视频转骨骼动画（早期原型探索）**：FlowHMR
 - **视频生成**：MiniMax H3
 - **参考图片生成**：GPT Image 2.5
 - **算力提供**：Google Colab

@@ -52,6 +52,9 @@ ExportedObj/
 /assets/
 /Builds/
 /verification/
+performance/__pycache__/
+performance/*/__pycache__/
+performance/*/out/
 *.bundle
 *.zip
 

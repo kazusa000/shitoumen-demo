@@ -43,6 +43,7 @@ namespace M1
         Transform Walker => shots[Explore].transform;
         const float Height = 1.665f;
         Material film;
+        FloatParameter keyedExposure;
         Light key,rim;
         Light Lamp(string id)
         {
@@ -75,6 +76,7 @@ namespace M1
             vignette.intensity.Override(.24f);
             vignette.smoothness.Override(.56f);
             var grade=volume.profile.Add<ColorAdjustments>();
+            keyedExposure=grade.postExposure;
             grade.saturation.Override(-10);
             grade.contrast.Override(7);
             key=Lamp("Camera bounce");
@@ -237,7 +239,10 @@ namespace M1
         void LateUpdate()
         {
             bool portrait=Shot>=2 && Shot<=4;
+            bool keyed=portrait && story.HandLens;
             depth.active=portrait && !story.Busy && !story.prop.inspect;
+            keyedExposure.overrideState=keyed;
+            keyedExposure.value=keyed && period==0 ? (Shot==Mayuri?.17f:.55f) : 0;
             var subject=actors[portrait?Shot-2:story.Line?.who??1];
             Vector3 face=subject.Eye.position;
             Vector3 front=(lens.transform.position-face).normalized;
